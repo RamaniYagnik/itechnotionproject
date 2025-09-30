@@ -1,0 +1,1180 @@
+2025-09-22 13:33:02 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 13:33:02 [INFO]: ✅ Database connected
+2025-09-22 13:33:02 [INFO]: ✅ Tables synced
+2025-09-22 13:33:02 [INFO]: 🚀 Server running on port 4000
+2025-09-22 13:33:20 [WARN]: Invalid or expired token
+2025-09-22 13:33:20 [ERROR]: Token verification error
+2025-09-22 13:33:20 [WARN]: Invalid or expired token
+2025-09-22 13:33:20 [ERROR]: Token verification error
+2025-09-22 13:33:20 [WARN]: Invalid or expired token
+2025-09-22 13:33:20 [ERROR]: Token verification error
+2025-09-22 13:33:20 [WARN]: Invalid or expired token
+2025-09-22 13:33:20 [ERROR]: Token verification error
+2025-09-22 13:33:27 [WARN]: Invalid or expired token
+2025-09-22 13:33:27 [ERROR]: Token verification error
+2025-09-22 13:33:27 [WARN]: Invalid or expired token
+2025-09-22 13:33:27 [ERROR]: Token verification error
+2025-09-22 13:33:27 [WARN]: Invalid or expired token
+2025-09-22 13:33:27 [ERROR]: Token verification error
+2025-09-22 13:33:27 [WARN]: Invalid or expired token
+2025-09-22 13:33:27 [ERROR]: Token verification error
+2025-09-22 13:33:30 [INFO]: User logged out successfully
+2025-09-22 13:33:40 [INFO]: User logged in: yagnik@gmail.com
+2025-09-22 13:36:06 [INFO]: Category soft deleted: 14
+2025-09-22 13:42:12 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 13:42:12 [INFO]: ✅ Database connected
+2025-09-22 13:42:12 [INFO]: ✅ Tables synced
+2025-09-22 13:42:12 [INFO]: 🚀 Server running on port 4000
+2025-09-22 14:28:19 [WARN]: Invalid or expired token
+2025-09-22 14:28:19 [ERROR]: Token verification error
+2025-09-22 14:28:19 [WARN]: Invalid or expired token
+2025-09-22 14:28:19 [ERROR]: Token verification error
+2025-09-22 14:28:19 [WARN]: Invalid or expired token
+2025-09-22 14:28:19 [ERROR]: Token verification error
+2025-09-22 14:28:19 [WARN]: Invalid or expired token
+2025-09-22 14:28:19 [ERROR]: Token verification error
+2025-09-22 14:33:39 [WARN]: Invalid or expired token
+2025-09-22 14:33:39 [ERROR]: Token verification error
+2025-09-22 14:34:04 [INFO]: User logged in: user@gmail.com
+2025-09-22 14:34:33 [WARN]: Access denied - Admin/Sub-Admin only
+2025-09-22 14:35:17 [WARN]: Invalid or expired token
+2025-09-22 14:35:17 [ERROR]: Token verification error
+2025-09-22 14:35:17 [WARN]: Invalid or expired token
+2025-09-22 14:35:17 [ERROR]: Token verification error
+2025-09-22 14:35:17 [WARN]: Invalid or expired token
+2025-09-22 14:35:17 [ERROR]: Token verification error
+2025-09-22 14:35:17 [WARN]: Invalid or expired token
+2025-09-22 14:35:17 [ERROR]: Token verification error
+2025-09-22 14:35:23 [WARN]: Invalid or expired token
+2025-09-22 14:35:23 [ERROR]: Token verification error
+2025-09-22 14:35:23 [WARN]: Invalid or expired token
+2025-09-22 14:35:23 [ERROR]: Token verification error
+2025-09-22 14:35:23 [WARN]: Invalid or expired token
+2025-09-22 14:35:23 [ERROR]: Token verification error
+2025-09-22 14:35:23 [WARN]: Invalid or expired token
+2025-09-22 14:35:23 [ERROR]: Token verification error
+2025-09-22 14:35:29 [INFO]: User logged out successfully
+2025-09-22 14:35:41 [INFO]: User logged in: yagnik@gmail.com
+2025-09-22 14:40:33 [INFO]: User logged out successfully
+2025-09-22 14:40:45 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 14:40:45 [INFO]: ✅ Database connected
+2025-09-22 14:40:45 [INFO]: ✅ Tables synced
+2025-09-22 14:40:45 [INFO]: 🚀 Server running on port 4000
+2025-09-22 14:40:49 [WARN]: Access denied - no token provided
+2025-09-22 14:40:49 [ERROR]: Token verification error
+2025-09-22 14:40:49 [WARN]: Access denied - no token provided
+2025-09-22 14:40:49 [ERROR]: Token verification error
+2025-09-22 14:40:49 [WARN]: Access denied - no token provided
+2025-09-22 14:40:49 [ERROR]: Token verification error
+2025-09-22 14:40:49 [WARN]: Access denied - no token provided
+2025-09-22 14:40:49 [ERROR]: Token verification error
+2025-09-22 14:40:51 [WARN]: Access denied - no token provided
+2025-09-22 14:40:51 [ERROR]: Token verification error
+2025-09-22 14:40:51 [WARN]: Access denied - no token provided
+2025-09-22 14:40:51 [ERROR]: Token verification error
+2025-09-22 14:40:51 [WARN]: Access denied - no token provided
+2025-09-22 14:40:51 [ERROR]: Token verification error
+2025-09-22 14:40:51 [WARN]: Access denied - no token provided
+2025-09-22 14:40:51 [ERROR]: Token verification error
+2025-09-22 14:41:04 [INFO]: User logged in: yagnik@gmail.com
+2025-09-22 14:42:49 [WARN]: Invalid or expired token
+2025-09-22 14:42:49 [ERROR]: Token verification error
+2025-09-22 14:47:07 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 14:47:07 [INFO]: ✅ Database connected
+2025-09-22 14:47:08 [INFO]: ✅ Tables synced
+2025-09-22 14:47:08 [INFO]: 🚀 Server running on port 4000
+2025-09-22 14:47:48 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 14:47:48 [INFO]: ✅ Database connected
+2025-09-22 14:47:48 [INFO]: ✅ Tables synced
+2025-09-22 14:47:48 [INFO]: 🚀 Server running on port 4000
+2025-09-22 14:47:52 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 14:47:52 [INFO]: ✅ Database connected
+2025-09-22 14:47:52 [INFO]: ✅ Tables synced
+2025-09-22 14:47:52 [INFO]: 🚀 Server running on port 4000
+2025-09-22 14:48:03 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 14:48:03 [INFO]: ✅ Database connected
+2025-09-22 14:48:03 [INFO]: ✅ Tables synced
+2025-09-22 14:48:03 [INFO]: 🚀 Server running on port 4000
+2025-09-22 14:48:18 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 14:48:18 [INFO]: ✅ Database connected
+2025-09-22 14:48:18 [INFO]: ✅ Tables synced
+2025-09-22 14:48:18 [INFO]: 🚀 Server running on port 4000
+2025-09-22 14:48:20 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 14:48:20 [INFO]: ✅ Database connected
+2025-09-22 14:48:20 [INFO]: ✅ Tables synced
+2025-09-22 14:48:20 [INFO]: 🚀 Server running on port 4000
+2025-09-22 14:48:43 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 14:48:43 [INFO]: ✅ Database connected
+2025-09-22 14:48:44 [INFO]: ✅ Tables synced
+2025-09-22 14:48:44 [INFO]: 🚀 Server running on port 4000
+2025-09-22 14:48:47 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 14:48:47 [INFO]: ✅ Database connected
+2025-09-22 14:48:47 [INFO]: ✅ Tables synced
+2025-09-22 14:48:47 [INFO]: 🚀 Server running on port 4000
+2025-09-22 14:48:49 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 14:48:49 [INFO]: ✅ Database connected
+2025-09-22 14:48:50 [INFO]: ✅ Tables synced
+2025-09-22 14:48:50 [INFO]: 🚀 Server running on port 4000
+2025-09-22 14:49:02 [WARN]: Invalid or expired token
+2025-09-22 14:49:02 [INFO]: Refresh token renewed for user: yagnik@gmail.com
+2025-09-22 14:49:30 [INFO]: User logged out successfully
+2025-09-22 14:49:42 [INFO]: User logged in: yagnik@gmail.com
+2025-09-22 14:51:20 [WARN]: Invalid or expired token
+2025-09-22 14:51:20 [INFO]: Refresh token renewed for user: yagnik@gmail.com
+2025-09-22 14:52:24 [WARN]: Invalid or expired token
+2025-09-22 14:52:24 [INFO]: Refresh token renewed for user: yagnik@gmail.com
+2025-09-22 14:53:40 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 14:53:40 [INFO]: ✅ Database connected
+2025-09-22 14:53:40 [INFO]: ✅ Tables synced
+2025-09-22 14:53:40 [INFO]: 🚀 Server running on port 4000
+2025-09-22 14:53:54 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 14:53:54 [INFO]: ✅ Database connected
+2025-09-22 14:53:54 [INFO]: ✅ Tables synced
+2025-09-22 14:53:54 [INFO]: 🚀 Server running on port 4000
+2025-09-22 15:02:50 [WARN]: Invalid or expired token
+2025-09-22 15:02:50 [WARN]: Invalid or expired token
+2025-09-22 15:02:50 [INFO]: Refresh token renewed for user: yagnik@gmail.com
+2025-09-22 15:09:51 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 15:09:51 [INFO]: ✅ Database connected
+2025-09-22 15:09:51 [INFO]: ✅ Tables synced
+2025-09-22 15:09:51 [INFO]: 🚀 Server running on port 4000
+2025-09-22 15:20:42 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 15:20:42 [INFO]: ✅ Database connected
+2025-09-22 15:20:42 [INFO]: ✅ Tables synced
+2025-09-22 15:20:42 [INFO]: 🚀 Server running on port 4000
+2025-09-22 15:23:39 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 15:23:41 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 15:23:42 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 15:23:46 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 15:23:49 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 15:23:49 [INFO]: ✅ Database connected
+2025-09-22 15:23:49 [INFO]: ✅ Tables synced
+2025-09-22 15:23:49 [INFO]: 🚀 Server running on port 4000
+2025-09-22 15:23:53 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 15:24:46 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 15:24:51 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 15:24:54 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 15:24:54 [INFO]: ✅ Database connected
+2025-09-22 15:24:54 [INFO]: ✅ Tables synced
+2025-09-22 15:24:54 [INFO]: 🚀 Server running on port 4000
+2025-09-22 15:25:11 [WARN]: Invalid or expired token
+2025-09-22 15:25:11 [WARN]: Invalid or expired token
+2025-09-22 15:25:11 [WARN]: Invalid or expired token
+2025-09-22 15:25:11 [WARN]: Invalid or expired token
+2025-09-22 15:25:11 [INFO]: Refresh token renewed for user: yagnik@gmail.com
+2025-09-22 15:31:53 [INFO]: Category soft deleted: 15
+2025-09-22 15:31:54 [INFO]: Category soft deleted: 13
+2025-09-22 15:38:46 [WARN]: Invalid or expired token
+2025-09-22 15:51:29 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 15:51:29 [INFO]: ✅ Database connected
+2025-09-22 15:51:29 [INFO]: ✅ Tables synced
+2025-09-22 15:51:29 [INFO]: 🚀 Server running on port 4000
+2025-09-22 16:06:41 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 16:06:41 [INFO]: ✅ Database connected
+2025-09-22 16:06:41 [INFO]: ✅ Tables synced
+2025-09-22 16:06:41 [INFO]: 🚀 Server running on port 4000
+2025-09-22 16:06:45 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 16:06:45 [INFO]: ✅ Database connected
+2025-09-22 16:06:45 [INFO]: ✅ Tables synced
+2025-09-22 16:06:45 [INFO]: 🚀 Server running on port 4000
+2025-09-22 16:06:48 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 16:06:48 [INFO]: ✅ Database connected
+2025-09-22 16:06:48 [INFO]: ✅ Tables synced
+2025-09-22 16:06:48 [INFO]: 🚀 Server running on port 4000
+2025-09-22 16:06:59 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 16:06:59 [INFO]: ✅ Database connected
+2025-09-22 16:06:59 [INFO]: ✅ Tables synced
+2025-09-22 16:06:59 [INFO]: 🚀 Server running on port 4000
+2025-09-22 16:08:40 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 16:08:40 [INFO]: ✅ Database connected
+2025-09-22 16:08:40 [INFO]: ✅ Tables synced
+2025-09-22 16:08:40 [INFO]: 🚀 Server running on port 4000
+2025-09-22 16:09:00 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 16:09:00 [INFO]: ✅ Database connected
+2025-09-22 16:09:00 [INFO]: ✅ Tables synced
+2025-09-22 16:09:00 [INFO]: 🚀 Server running on port 4000
+2025-09-22 16:09:02 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 16:09:02 [INFO]: ✅ Database connected
+2025-09-22 16:09:02 [INFO]: ✅ Tables synced
+2025-09-22 16:09:02 [INFO]: 🚀 Server running on port 4000
+2025-09-22 16:16:49 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 16:16:49 [INFO]: ✅ Database connected
+2025-09-22 16:16:49 [INFO]: ✅ Tables synced
+2025-09-22 16:16:49 [INFO]: 🚀 Server running on port 4000
+2025-09-22 16:17:38 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 16:17:38 [INFO]: ✅ Database connected
+2025-09-22 16:17:38 [INFO]: ✅ Tables synced
+2025-09-22 16:17:38 [INFO]: 🚀 Server running on port 4000
+2025-09-22 16:34:42 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 16:34:42 [INFO]: ✅ Database connected
+2025-09-22 16:34:42 [INFO]: ✅ Tables synced
+2025-09-22 16:34:42 [INFO]: 🚀 Server running on port 4000
+2025-09-22 16:34:43 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 16:34:43 [INFO]: ✅ Database connected
+2025-09-22 16:34:43 [INFO]: ✅ Tables synced
+2025-09-22 16:34:43 [INFO]: 🚀 Server running on port 4000
+2025-09-22 17:40:24 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 17:40:24 [INFO]: ✅ Database connected
+2025-09-22 17:40:24 [INFO]: ✅ Tables synced
+2025-09-22 17:40:24 [INFO]: 🚀 Server running on port 4000
+2025-09-22 17:43:26 [WARN]: Invalid or expired token
+2025-09-22 17:43:26 [INFO]: Refresh token renewed for user: yagnik@gmail.com
+2025-09-22 17:44:25 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 17:44:25 [INFO]: ✅ Database connected
+2025-09-22 17:44:25 [INFO]: ✅ Tables synced
+2025-09-22 17:44:25 [INFO]: 🚀 Server running on port 4000
+2025-09-22 17:44:51 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 17:44:51 [INFO]: ✅ Database connected
+2025-09-22 17:44:51 [INFO]: ✅ Tables synced
+2025-09-22 17:44:51 [INFO]: 🚀 Server running on port 4000
+2025-09-22 18:25:32 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-22 18:25:32 [INFO]: ✅ Database connected
+2025-09-22 18:25:32 [INFO]: ✅ Tables synced
+2025-09-22 18:25:32 [INFO]: 🚀 Server running on port 4000
+2025-09-23 10:15:27 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 10:15:28 [INFO]: ✅ Database connected
+2025-09-23 10:15:28 [INFO]: ✅ Tables synced
+2025-09-23 10:15:28 [INFO]: 🚀 Server running on port 4000
+2025-09-23 10:31:07 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 10:31:07 [INFO]: ✅ Database connected
+2025-09-23 10:31:07 [INFO]: ✅ Tables synced
+2025-09-23 10:31:07 [INFO]: 🚀 Server running on port 4000
+2025-09-23 10:31:15 [WARN]: Invalid or expired token
+2025-09-23 10:31:15 [WARN]: Invalid or expired token
+2025-09-23 10:31:15 [WARN]: Invalid or expired token
+2025-09-23 10:31:15 [WARN]: Invalid or expired token
+2025-09-23 10:31:15 [INFO]: Refresh token renewed for user: yagnik@gmail.com
+2025-09-23 10:31:22 [INFO]: User logged out successfully
+2025-09-23 10:32:00 [INFO]: User logged in: yagnik@gmail.com
+2025-09-23 10:36:29 [INFO]: Category updated: 1
+2025-09-23 10:36:58 [INFO]: User logged out successfully
+2025-09-23 10:40:39 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 10:40:39 [INFO]: ✅ Database connected
+2025-09-23 10:40:39 [INFO]: ✅ Tables synced
+2025-09-23 10:40:39 [INFO]: 🚀 Server running on port 4000
+2025-09-23 10:40:45 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 10:40:45 [INFO]: ✅ Database connected
+2025-09-23 10:40:45 [INFO]: ✅ Tables synced
+2025-09-23 10:40:45 [INFO]: 🚀 Server running on port 4000
+2025-09-23 10:47:23 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 10:47:23 [INFO]: ✅ Database connected
+2025-09-23 10:47:23 [INFO]: ✅ Tables synced
+2025-09-23 10:47:23 [INFO]: 🚀 Server running on port 4000
+2025-09-23 10:50:01 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 10:50:01 [INFO]: ✅ Database connected
+2025-09-23 10:50:02 [INFO]: ✅ Tables synced
+2025-09-23 10:50:02 [INFO]: 🚀 Server running on port 4000
+2025-09-23 10:50:03 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 10:50:03 [INFO]: ✅ Database connected
+2025-09-23 10:50:03 [INFO]: ✅ Tables synced
+2025-09-23 10:50:03 [INFO]: 🚀 Server running on port 4000
+2025-09-23 10:51:04 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 10:51:04 [INFO]: ✅ Database connected
+2025-09-23 10:51:04 [INFO]: ✅ Tables synced
+2025-09-23 10:51:04 [INFO]: 🚀 Server running on port 4000
+2025-09-23 10:55:52 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 10:55:52 [INFO]: ✅ Database connected
+2025-09-23 10:55:52 [INFO]: ✅ Tables synced
+2025-09-23 10:55:52 [INFO]: 🚀 Server running on port 4000
+2025-09-23 11:07:29 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 11:07:29 [INFO]: ✅ Database connected
+2025-09-23 11:07:29 [INFO]: ✅ Tables synced
+2025-09-23 11:07:29 [INFO]: 🚀 Server running on port 4000
+2025-09-23 11:09:30 [WARN]: Access denied - no token provided
+2025-09-23 11:09:30 [WARN]: Access denied - no token provided
+2025-09-23 11:09:30 [WARN]: Access denied - no token provided
+2025-09-23 11:09:30 [WARN]: Access denied - no token provided
+2025-09-23 11:18:44 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 11:18:44 [INFO]: ✅ Database connected
+2025-09-23 11:18:44 [INFO]: ✅ Tables synced
+2025-09-23 11:18:44 [INFO]: 🚀 Server running on port 4000
+2025-09-23 11:18:47 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 11:18:47 [INFO]: ✅ Database connected
+2025-09-23 11:18:47 [INFO]: ✅ Tables synced
+2025-09-23 11:18:47 [INFO]: 🚀 Server running on port 4000
+2025-09-23 11:18:51 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 11:18:51 [INFO]: ✅ Database connected
+2025-09-23 11:18:51 [INFO]: ✅ Tables synced
+2025-09-23 11:18:51 [INFO]: 🚀 Server running on port 4000
+2025-09-23 11:42:04 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 11:42:05 [INFO]: ✅ Database connected
+2025-09-23 11:42:05 [INFO]: ✅ Tables synced
+2025-09-23 11:42:05 [INFO]: 🚀 Server running on port 4000
+2025-09-23 11:42:20 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 11:42:21 [INFO]: ✅ Database connected
+2025-09-23 11:42:21 [INFO]: ✅ Tables synced
+2025-09-23 11:42:21 [INFO]: 🚀 Server running on port 4000
+2025-09-23 11:43:06 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 11:43:06 [INFO]: ✅ Database connected
+2025-09-23 11:43:07 [INFO]: ✅ Tables synced
+2025-09-23 11:43:07 [INFO]: 🚀 Server running on port 4000
+2025-09-23 11:49:52 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 11:49:52 [INFO]: ✅ Database connected
+2025-09-23 11:49:52 [INFO]: ✅ Tables synced
+2025-09-23 11:49:52 [INFO]: 🚀 Server running on port 4000
+2025-09-23 11:50:09 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 11:50:09 [INFO]: ✅ Database connected
+2025-09-23 11:50:09 [INFO]: ✅ Tables synced
+2025-09-23 11:50:09 [INFO]: 🚀 Server running on port 4000
+2025-09-23 11:53:55 [WARN]: Access denied - no token provided
+2025-09-23 11:53:55 [WARN]: Access denied - no token provided
+2025-09-23 11:53:55 [WARN]: Access denied - no token provided
+2025-09-23 11:53:55 [WARN]: Access denied - no token provided
+2025-09-23 11:59:59 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 11:59:59 [INFO]: ✅ Database connected
+2025-09-23 11:59:59 [INFO]: ✅ Tables synced
+2025-09-23 11:59:59 [INFO]: 🚀 Server running on port 4000
+2025-09-23 12:00:10 [INFO]: Verification email sent to: ramaniyagnik06@gmail.com
+2025-09-23 12:00:28 [WARN]: Login failed - email not verified: ramaniyagnik06@gmail.com
+2025-09-23 12:00:46 [WARN]: Access denied - no token provided
+2025-09-23 12:00:46 [WARN]: Access denied - no token provided
+2025-09-23 12:00:47 [WARN]: Access denied - no token provided
+2025-09-23 12:00:47 [WARN]: Access denied - no token provided
+2025-09-23 12:00:49 [INFO]: Welcome email sent to: ramaniyagnik06@gmail.com
+2025-09-23 12:00:49 [INFO]: Email verified successfully for user: ramaniyagnik06@gmail.com
+2025-09-23 12:01:12 [INFO]: User logged in: ramaniyagnik06@gmail.com
+2025-09-23 12:02:04 [INFO]: User logged out successfully
+2025-09-23 12:02:17 [INFO]: User logged in: ramaniyagnik06@gmail.com
+2025-09-23 12:03:10 [INFO]: User logged out successfully
+2025-09-23 12:03:24 [WARN]: Login failed - email not verified: yagnik@gmail.com
+2025-09-23 12:04:37 [WARN]: Access denied - no token provided
+2025-09-23 12:04:37 [WARN]: Access denied - no token provided
+2025-09-23 12:04:37 [WARN]: Access denied - no token provided
+2025-09-23 12:04:37 [WARN]: Access denied - no token provided
+2025-09-23 12:05:51 [INFO]: Verification email sent to: abcd@gmail.com
+2025-09-23 12:06:06 [WARN]: Login failed - email not verified: abcd@gmail.com
+2025-09-23 12:06:10 [WARN]: Login failed - email not verified: abcd@gmail.com
+2025-09-23 12:07:41 [INFO]: User logged in: ramaniyagnik06@gmail.com
+2025-09-23 12:11:04 [INFO]: User logged out successfully
+2025-09-23 12:13:02 [INFO]: Verification email sent to: yagnik.itechnotion@gmail.com
+2025-09-23 12:13:22 [WARN]: Access denied - no token provided
+2025-09-23 12:13:22 [WARN]: Access denied - no token provided
+2025-09-23 12:13:22 [WARN]: Access denied - no token provided
+2025-09-23 12:13:22 [WARN]: Access denied - no token provided
+2025-09-23 12:13:24 [INFO]: Welcome email sent to: yagnik.itechnotion@gmail.com
+2025-09-23 12:13:24 [INFO]: Email verified successfully for user: yagnik.itechnotion@gmail.com
+2025-09-23 12:13:50 [INFO]: User logged in: yagnik.itechnotion@gmail.com
+2025-09-23 12:20:42 [WARN]: Logout failed - invalid refresh token
+2025-09-23 12:20:42 [WARN]: Invalid refresh token used
+2025-09-23 12:20:43 [WARN]: Logout failed - invalid refresh token
+2025-09-23 12:20:47 [WARN]: Logout failed - invalid refresh token
+2025-09-23 12:20:47 [WARN]: Logout failed - invalid refresh token
+2025-09-23 12:21:27 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 12:21:27 [INFO]: ✅ Database connected
+2025-09-23 12:21:27 [INFO]: ✅ Tables synced
+2025-09-23 12:21:27 [INFO]: 🚀 Server running on port 4000
+2025-09-23 12:23:06 [INFO]: Verification email sent to: yagnik.itechnotion@gmail.com
+2025-09-23 12:23:37 [INFO]: Welcome email sent to: yagnik.itechnotion@gmail.com
+2025-09-23 12:23:37 [INFO]: Email verified successfully for user: yagnik.itechnotion@gmail.com
+2025-09-23 12:24:09 [INFO]: User logged in: yagnik.itechnotion@gmail.com
+2025-09-23 12:25:03 [INFO]: User logged in: yagnik.itechnotion@gmail.com
+2025-09-23 12:26:20 [INFO]: User logged out successfully
+2025-09-23 12:27:04 [INFO]: Verification email sent to: ramaniyagnik06@gmail.com
+2025-09-23 12:27:23 [WARN]: Access denied - no token provided
+2025-09-23 12:27:23 [WARN]: Access denied - no token provided
+2025-09-23 12:27:23 [WARN]: Access denied - no token provided
+2025-09-23 12:27:23 [WARN]: Access denied - no token provided
+2025-09-23 12:27:26 [INFO]: Welcome email sent to: ramaniyagnik06@gmail.com
+2025-09-23 12:27:26 [INFO]: Email verified successfully for user: ramaniyagnik06@gmail.com
+2025-09-23 12:27:51 [INFO]: User logged in: ramaniyagnik06@gmail.com
+2025-09-23 12:28:45 [INFO]: User logged out successfully
+2025-09-23 12:29:28 [INFO]: Verification email sent to: ramaniyagnik02@gmail.com
+2025-09-23 12:29:54 [WARN]: Access denied - no token provided
+2025-09-23 12:29:54 [WARN]: Access denied - no token provided
+2025-09-23 12:29:54 [WARN]: Access denied - no token provided
+2025-09-23 12:29:54 [WARN]: Access denied - no token provided
+2025-09-23 12:29:57 [INFO]: Welcome email sent to: ramaniyagnik02@gmail.com
+2025-09-23 12:29:57 [INFO]: Email verified successfully for user: ramaniyagnik02@gmail.com
+2025-09-23 12:30:43 [INFO]: User logged in: ramaniyagnik02@gmail.com
+2025-09-23 12:31:45 [INFO]: User logged out successfully
+2025-09-23 12:32:02 [INFO]: User logged in: ramaniyagnik02@gmail.com
+2025-09-23 12:33:56 [INFO]: User logged out successfully
+2025-09-23 12:34:11 [INFO]: User logged in: yagnik.itechnotion@gmail.com
+2025-09-23 12:43:05 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 12:43:05 [INFO]: ✅ Database connected
+2025-09-23 12:43:05 [INFO]: ✅ Tables synced
+2025-09-23 12:43:05 [INFO]: 🚀 Server running on port 4000
+2025-09-23 12:47:32 [INFO]: User logged out successfully
+2025-09-23 12:48:21 [INFO]: Verification email sent to: ramaniyagnik06@gmail.com
+2025-09-23 12:49:02 [WARN]: Access denied - no token provided
+2025-09-23 12:49:02 [WARN]: Access denied - no token provided
+2025-09-23 12:49:02 [WARN]: Access denied - no token provided
+2025-09-23 12:49:02 [WARN]: Access denied - no token provided
+2025-09-23 12:49:02 [INFO]: Email verified successfully for user: ramaniyagnik06@gmail.com
+2025-09-23 12:49:06 [INFO]: Welcome email sent to: ramaniyagnik06@gmail.com
+2025-09-23 12:49:32 [INFO]: User logged in: ramaniyagnik06@gmail.com
+2025-09-23 13:17:19 [WARN]: Invalid or expired token
+2025-09-23 13:17:19 [WARN]: Invalid or expired token
+2025-09-23 13:17:19 [WARN]: Invalid or expired token
+2025-09-23 13:17:19 [WARN]: Invalid or expired token
+2025-09-23 13:17:19 [INFO]: Refresh token renewed for user: ramaniyagnik06@gmail.com
+2025-09-23 13:53:14 [WARN]: Invalid or expired token
+2025-09-23 13:53:14 [WARN]: Invalid or expired token
+2025-09-23 13:53:14 [WARN]: Invalid or expired token
+2025-09-23 13:53:14 [WARN]: Invalid or expired token
+2025-09-23 13:53:14 [INFO]: Refresh token renewed for user: ramaniyagnik06@gmail.com
+2025-09-23 13:55:19 [INFO]: User logged out successfully
+2025-09-23 13:55:45 [INFO]: User logged in: yagnik.itechnotion@gmail.com
+2025-09-23 13:58:58 [INFO]: User logged out successfully
+2025-09-23 13:59:24 [INFO]: Verification email sent to: ramaniyagnik06@gmail.com
+2025-09-23 14:00:09 [WARN]: Access denied - no token provided
+2025-09-23 14:00:09 [WARN]: Access denied - no token provided
+2025-09-23 14:00:09 [WARN]: Access denied - no token provided
+2025-09-23 14:00:09 [WARN]: Access denied - no token provided
+2025-09-23 14:00:09 [INFO]: Email verified successfully for user: ramaniyagnik06@gmail.com
+2025-09-23 14:00:11 [INFO]: Welcome email sent to: ramaniyagnik06@gmail.com
+2025-09-23 14:00:39 [INFO]: User logged in: ramaniyagnik06@gmail.com
+2025-09-23 14:05:42 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:05:42 [INFO]: ✅ Database connected
+2025-09-23 14:05:42 [INFO]: ✅ Tables synced
+2025-09-23 14:05:42 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:05:45 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:05:45 [INFO]: ✅ Database connected
+2025-09-23 14:05:45 [INFO]: ✅ Tables synced
+2025-09-23 14:05:45 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:08:57 [WARN]: Logout failed - invalid refresh token
+2025-09-23 14:08:57 [WARN]: Invalid refresh token used
+2025-09-23 14:08:59 [WARN]: Logout failed - invalid refresh token
+2025-09-23 14:10:01 [INFO]: Verification email sent to: ramaniyagnik06@gmail.com
+2025-09-23 14:10:52 [WARN]: Login failed - email not verified: ramaniyagnik06@gmail.com
+2025-09-23 14:10:52 [WARN]: Invalid refresh token used
+2025-09-23 14:12:28 [WARN]: Login failed - invalid password for: yagnik.itechnotion@gmail.com
+2025-09-23 14:12:28 [WARN]: Invalid refresh token used
+2025-09-23 14:17:01 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:17:01 [INFO]: ✅ Database connected
+2025-09-23 14:17:01 [INFO]: ✅ Tables synced
+2025-09-23 14:17:01 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:17:19 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:17:19 [INFO]: ✅ Database connected
+2025-09-23 14:17:19 [INFO]: ✅ Tables synced
+2025-09-23 14:17:19 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:17:20 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:17:20 [INFO]: ✅ Database connected
+2025-09-23 14:17:20 [INFO]: ✅ Tables synced
+2025-09-23 14:17:20 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:17:23 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:17:23 [INFO]: ✅ Database connected
+2025-09-23 14:17:23 [INFO]: ✅ Tables synced
+2025-09-23 14:17:23 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:17:25 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:17:25 [INFO]: ✅ Database connected
+2025-09-23 14:17:25 [INFO]: ✅ Tables synced
+2025-09-23 14:17:25 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:17:27 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:17:28 [INFO]: ✅ Database connected
+2025-09-23 14:17:28 [INFO]: ✅ Tables synced
+2025-09-23 14:17:28 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:17:52 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:17:52 [INFO]: ✅ Database connected
+2025-09-23 14:17:52 [INFO]: ✅ Tables synced
+2025-09-23 14:17:52 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:18:22 [WARN]: Invalid or expired token
+2025-09-23 14:18:22 [WARN]: Invalid or expired token
+2025-09-23 14:18:22 [WARN]: Invalid or expired token
+2025-09-23 14:18:22 [WARN]: Invalid or expired token
+2025-09-23 14:18:22 [WARN]: Invalid or expired token
+2025-09-23 14:18:22 [WARN]: Invalid or expired token
+2025-09-23 14:18:22 [WARN]: Invalid or expired token
+2025-09-23 14:18:22 [WARN]: Invalid or expired token
+2025-09-23 14:18:22 [WARN]: Invalid refresh token used
+2025-09-23 14:18:22 [WARN]: Invalid refresh token used
+2025-09-23 14:18:25 [WARN]: Invalid or expired token
+2025-09-23 14:18:25 [WARN]: Invalid or expired token
+2025-09-23 14:18:25 [WARN]: Invalid or expired token
+2025-09-23 14:18:25 [WARN]: Invalid or expired token
+2025-09-23 14:18:25 [WARN]: Invalid refresh token used
+2025-09-23 14:18:27 [WARN]: Logout failed - invalid refresh token
+2025-09-23 14:18:31 [WARN]: Invalid or expired token
+2025-09-23 14:18:31 [WARN]: Invalid or expired token
+2025-09-23 14:18:31 [WARN]: Invalid or expired token
+2025-09-23 14:18:31 [WARN]: Invalid or expired token
+2025-09-23 14:18:31 [WARN]: Invalid refresh token used
+2025-09-23 14:19:31 [WARN]: Invalid or expired token
+2025-09-23 14:19:31 [WARN]: Invalid or expired token
+2025-09-23 14:19:31 [WARN]: Invalid or expired token
+2025-09-23 14:19:31 [WARN]: Invalid or expired token
+2025-09-23 14:19:31 [WARN]: Invalid refresh token used
+2025-09-23 14:20:22 [INFO]: User logged in: admin@gmail.com
+2025-09-23 14:21:02 [INFO]: User logged out successfully
+2025-09-23 14:21:04 [WARN]: Access denied - no token provided
+2025-09-23 14:21:04 [WARN]: Access denied - no token provided
+2025-09-23 14:21:04 [WARN]: Access denied - no token provided
+2025-09-23 14:21:04 [WARN]: Access denied - no token provided
+2025-09-23 14:21:05 [WARN]: Access denied - no token provided
+2025-09-23 14:21:05 [WARN]: Access denied - no token provided
+2025-09-23 14:21:05 [WARN]: Access denied - no token provided
+2025-09-23 14:21:05 [WARN]: Access denied - no token provided
+2025-09-23 14:21:05 [WARN]: Access denied - no token provided
+2025-09-23 14:21:05 [WARN]: Access denied - no token provided
+2025-09-23 14:21:05 [WARN]: Access denied - no token provided
+2025-09-23 14:21:05 [WARN]: Access denied - no token provided
+2025-09-23 14:21:21 [WARN]: Login failed - invalid password for: yagnik.itechnotion@gmail.com
+2025-09-23 14:21:33 [INFO]: User logged in: yagnik.itechnotion@gmail.com
+2025-09-23 14:22:53 [INFO]: User logged out successfully
+2025-09-23 14:23:22 [INFO]: User logged in: yagnik.itechnotion@gmail.com
+2025-09-23 14:24:37 [INFO]: User logged out successfully
+2025-09-23 14:29:36 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:29:36 [INFO]: ✅ Database connected
+2025-09-23 14:29:36 [INFO]: ✅ Tables synced
+2025-09-23 14:29:36 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:29:43 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:29:43 [INFO]: ✅ Database connected
+2025-09-23 14:29:43 [INFO]: ✅ Tables synced
+2025-09-23 14:29:43 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:30:00 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:30:00 [INFO]: ✅ Database connected
+2025-09-23 14:30:00 [INFO]: ✅ Tables synced
+2025-09-23 14:30:00 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:30:10 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:30:10 [INFO]: ✅ Database connected
+2025-09-23 14:30:10 [INFO]: ✅ Tables synced
+2025-09-23 14:30:10 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:32:28 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:32:28 [INFO]: ✅ Database connected
+2025-09-23 14:32:28 [INFO]: ✅ Tables synced
+2025-09-23 14:32:28 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:35:12 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:35:12 [INFO]: ✅ Database connected
+2025-09-23 14:35:12 [INFO]: ✅ Tables synced
+2025-09-23 14:35:12 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:35:32 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:35:32 [INFO]: ✅ Database connected
+2025-09-23 14:35:32 [INFO]: ✅ Tables synced
+2025-09-23 14:35:32 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:35:48 [WARN]: Access denied - no token provided
+2025-09-23 14:35:48 [WARN]: Access denied - no token provided
+2025-09-23 14:35:48 [WARN]: Access denied - no token provided
+2025-09-23 14:35:48 [WARN]: Access denied - no token provided
+2025-09-23 14:35:48 [WARN]: Access denied - no token provided
+2025-09-23 14:35:48 [WARN]: Access denied - no token provided
+2025-09-23 14:35:48 [WARN]: Access denied - no token provided
+2025-09-23 14:35:48 [WARN]: Access denied - no token provided
+2025-09-23 14:38:54 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:38:54 [INFO]: ✅ Database connected
+2025-09-23 14:38:54 [INFO]: ✅ Tables synced
+2025-09-23 14:38:54 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:39:05 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:39:05 [INFO]: ✅ Database connected
+2025-09-23 14:39:05 [INFO]: ✅ Tables synced
+2025-09-23 14:39:05 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:39:08 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:39:08 [INFO]: ✅ Database connected
+2025-09-23 14:39:08 [INFO]: ✅ Tables synced
+2025-09-23 14:39:08 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:39:11 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:39:11 [INFO]: ✅ Database connected
+2025-09-23 14:39:11 [INFO]: ✅ Tables synced
+2025-09-23 14:39:11 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:39:13 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:39:13 [INFO]: ✅ Database connected
+2025-09-23 14:39:13 [INFO]: ✅ Tables synced
+2025-09-23 14:39:13 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:40:06 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:40:06 [INFO]: ✅ Database connected
+2025-09-23 14:40:06 [INFO]: ✅ Tables synced
+2025-09-23 14:40:06 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:40:07 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:40:07 [INFO]: ✅ Database connected
+2025-09-23 14:40:07 [INFO]: ✅ Tables synced
+2025-09-23 14:40:07 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:40:08 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:40:08 [INFO]: ✅ Database connected
+2025-09-23 14:40:08 [INFO]: ✅ Tables synced
+2025-09-23 14:40:08 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:40:12 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:40:12 [INFO]: ✅ Database connected
+2025-09-23 14:40:12 [INFO]: ✅ Tables synced
+2025-09-23 14:40:12 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:40:15 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:40:15 [INFO]: ✅ Database connected
+2025-09-23 14:40:15 [INFO]: ✅ Tables synced
+2025-09-23 14:40:15 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:40:49 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:40:49 [INFO]: ✅ Database connected
+2025-09-23 14:40:49 [INFO]: ✅ Tables synced
+2025-09-23 14:40:49 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:40:49 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:40:49 [INFO]: ✅ Database connected
+2025-09-23 14:40:50 [INFO]: ✅ Tables synced
+2025-09-23 14:40:50 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:41:01 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:41:01 [INFO]: ✅ Database connected
+2025-09-23 14:41:01 [INFO]: ✅ Tables synced
+2025-09-23 14:41:01 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:41:28 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:41:28 [INFO]: ✅ Database connected
+2025-09-23 14:41:28 [INFO]: ✅ Tables synced
+2025-09-23 14:41:28 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:41:29 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 14:41:29 [INFO]: ✅ Database connected
+2025-09-23 14:41:29 [INFO]: ✅ Tables synced
+2025-09-23 14:41:29 [INFO]: 🚀 Server running on port 4000
+2025-09-23 14:42:04 [INFO]: User logged in: ramaniyagnik06@gmail.com
+2025-09-23 14:47:18 [INFO]: User logged out successfully
+2025-09-23 14:47:32 [WARN]: Login failed - invalid password for: yagnik.itechnotion@gmail.com
+2025-09-23 14:47:38 [INFO]: User logged in: yagnik.itechnotion@gmail.com
+2025-09-23 18:14:18 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-23 18:14:18 [INFO]: ✅ Database connected
+2025-09-23 18:14:18 [INFO]: ✅ Tables synced
+2025-09-23 18:14:18 [INFO]: 🚀 Server running on port 4000
+2025-09-24 09:42:31 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 09:42:31 [INFO]: ✅ Database connected
+2025-09-24 09:42:31 [INFO]: ✅ Tables synced
+2025-09-24 09:42:31 [INFO]: 🚀 Server running on port 4000
+2025-09-24 09:46:08 [WARN]: Invalid or expired token
+2025-09-24 09:46:08 [WARN]: Invalid or expired token
+2025-09-24 09:46:08 [WARN]: Invalid or expired token
+2025-09-24 09:46:08 [WARN]: Invalid or expired token
+2025-09-24 09:46:08 [INFO]: Refresh token renewed for user: yagnik.itechnotion@gmail.com
+2025-09-24 09:46:12 [INFO]: User logged out successfully
+2025-09-24 09:46:35 [WARN]: Login failed - invalid password for: yagnik.itechnotion@gmail.com
+2025-09-24 09:46:43 [INFO]: User logged in: yagnik.itechnotion@gmail.com
+2025-09-24 09:51:01 [INFO]: User logged out successfully
+2025-09-24 09:51:15 [INFO]: User logged in: ramaniyagnik06@gmail.com
+2025-09-24 10:00:40 [INFO]: User logged out successfully
+2025-09-24 10:19:34 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 10:19:34 [INFO]: ✅ Database connected
+2025-09-24 10:19:34 [INFO]: ✅ Tables synced
+2025-09-24 10:19:34 [INFO]: 🚀 Server running on port 4000
+2025-09-24 10:19:41 [WARN]: Access denied - no token provided
+2025-09-24 10:19:41 [WARN]: Access denied - no token provided
+2025-09-24 10:19:41 [WARN]: Access denied - no token provided
+2025-09-24 10:19:41 [WARN]: Access denied - no token provided
+2025-09-24 10:21:11 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 10:21:11 [INFO]: ✅ Database connected
+2025-09-24 10:21:11 [INFO]: ✅ Tables synced
+2025-09-24 10:21:11 [INFO]: 🚀 Server running on port 4000
+2025-09-24 10:21:20 [WARN]: Access denied - no token provided
+2025-09-24 10:21:20 [WARN]: Access denied - no token provided
+2025-09-24 10:21:20 [WARN]: Access denied - no token provided
+2025-09-24 10:21:20 [WARN]: Access denied - no token provided
+2025-09-24 10:23:21 [INFO]: User logged in: ramaniyagnik06@gmail.com
+2025-09-24 11:30:47 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:30:47 [INFO]: ✅ Database connected
+2025-09-24 11:30:47 [INFO]: ✅ Tables synced
+2025-09-24 11:30:47 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:30:59 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:31:00 [INFO]: ✅ Database connected
+2025-09-24 11:31:00 [INFO]: ✅ Tables synced
+2025-09-24 11:31:00 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:35:12 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:35:12 [INFO]: ✅ Database connected
+2025-09-24 11:35:12 [INFO]: ✅ Tables synced
+2025-09-24 11:35:12 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:36:29 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:36:29 [INFO]: ✅ Database connected
+2025-09-24 11:36:29 [INFO]: ✅ Tables synced
+2025-09-24 11:36:29 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:37:02 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:37:02 [INFO]: ✅ Database connected
+2025-09-24 11:37:02 [INFO]: ✅ Tables synced
+2025-09-24 11:37:02 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:37:14 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:37:14 [INFO]: ✅ Database connected
+2025-09-24 11:37:14 [INFO]: ✅ Tables synced
+2025-09-24 11:37:14 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:37:36 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:37:36 [INFO]: ✅ Database connected
+2025-09-24 11:37:36 [INFO]: ✅ Tables synced
+2025-09-24 11:37:37 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:37:41 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:37:41 [INFO]: ✅ Database connected
+2025-09-24 11:37:41 [INFO]: ✅ Tables synced
+2025-09-24 11:37:41 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:39:19 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:39:19 [INFO]: ✅ Database connected
+2025-09-24 11:39:19 [INFO]: ✅ Tables synced
+2025-09-24 11:39:19 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:39:27 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:39:27 [INFO]: ✅ Database connected
+2025-09-24 11:39:27 [INFO]: ✅ Tables synced
+2025-09-24 11:39:27 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:39:46 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:39:46 [INFO]: ✅ Database connected
+2025-09-24 11:39:46 [INFO]: ✅ Tables synced
+2025-09-24 11:39:46 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:39:52 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:39:57 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:40:02 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:40:06 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:40:21 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:40:21 [INFO]: ✅ Database connected
+2025-09-24 11:40:21 [INFO]: ✅ Tables synced
+2025-09-24 11:40:21 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:44:16 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:44:16 [INFO]: ✅ Database connected
+2025-09-24 11:44:16 [INFO]: ✅ Tables synced
+2025-09-24 11:44:16 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:44:18 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:44:18 [INFO]: ✅ Database connected
+2025-09-24 11:44:18 [INFO]: ✅ Tables synced
+2025-09-24 11:44:18 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:44:19 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:44:19 [INFO]: ✅ Database connected
+2025-09-24 11:44:19 [INFO]: ✅ Tables synced
+2025-09-24 11:44:19 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:44:37 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:44:37 [INFO]: ✅ Database connected
+2025-09-24 11:44:37 [INFO]: ✅ Tables synced
+2025-09-24 11:44:37 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:44:40 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:44:40 [INFO]: ✅ Database connected
+2025-09-24 11:44:40 [INFO]: ✅ Tables synced
+2025-09-24 11:44:40 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:44:41 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:44:41 [INFO]: ✅ Database connected
+2025-09-24 11:44:41 [INFO]: ✅ Tables synced
+2025-09-24 11:44:41 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:44:42 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:44:42 [INFO]: ✅ Database connected
+2025-09-24 11:44:42 [INFO]: ✅ Tables synced
+2025-09-24 11:44:42 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:44:44 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:44:44 [INFO]: ✅ Database connected
+2025-09-24 11:44:44 [INFO]: ✅ Tables synced
+2025-09-24 11:44:44 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:45:19 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:45:19 [INFO]: ✅ Database connected
+2025-09-24 11:45:19 [INFO]: ✅ Tables synced
+2025-09-24 11:45:19 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:46:16 [INFO]: User logged in: ramaniyagnik06@gmail.com
+2025-09-24 11:50:23 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:50:23 [INFO]: ✅ Database connected
+2025-09-24 11:50:23 [INFO]: ✅ Tables synced
+2025-09-24 11:50:23 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:50:25 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:50:25 [INFO]: ✅ Database connected
+2025-09-24 11:50:25 [INFO]: ✅ Tables synced
+2025-09-24 11:50:25 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:50:32 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:50:32 [INFO]: ✅ Database connected
+2025-09-24 11:50:32 [INFO]: ✅ Tables synced
+2025-09-24 11:50:32 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:50:36 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:50:36 [INFO]: ✅ Database connected
+2025-09-24 11:50:36 [INFO]: ✅ Tables synced
+2025-09-24 11:50:36 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:50:40 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:50:40 [INFO]: ✅ Database connected
+2025-09-24 11:50:40 [INFO]: ✅ Tables synced
+2025-09-24 11:50:40 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:50:41 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:50:41 [INFO]: ✅ Database connected
+2025-09-24 11:50:41 [INFO]: ✅ Tables synced
+2025-09-24 11:50:41 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:55:22 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:55:22 [INFO]: ✅ Database connected
+2025-09-24 11:55:22 [INFO]: ✅ Tables synced
+2025-09-24 11:55:22 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:56:54 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:56:54 [INFO]: ✅ Database connected
+2025-09-24 11:56:54 [INFO]: ✅ Tables synced
+2025-09-24 11:56:54 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:56:55 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:56:57 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:56:57 [INFO]: ✅ Database connected
+2025-09-24 11:56:57 [INFO]: ✅ Tables synced
+2025-09-24 11:56:57 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:57:02 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:57:03 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:57:07 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:57:07 [INFO]: ✅ Database connected
+2025-09-24 11:57:07 [INFO]: ✅ Tables synced
+2025-09-24 11:57:07 [INFO]: 🚀 Server running on port 4000
+2025-09-24 11:57:09 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:57:12 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 11:57:12 [INFO]: ✅ Database connected
+2025-09-24 11:57:12 [INFO]: ✅ Tables synced
+2025-09-24 11:57:12 [INFO]: 🚀 Server running on port 4000
+2025-09-24 12:03:58 [WARN]: Invalid or expired token
+2025-09-24 12:03:58 [WARN]: Invalid or expired token
+2025-09-24 12:03:58 [WARN]: Invalid or expired token
+2025-09-24 12:03:58 [WARN]: Invalid or expired token
+2025-09-24 12:03:58 [WARN]: Invalid refresh token used
+2025-09-24 12:04:47 [WARN]: Invalid or expired token
+2025-09-24 12:04:47 [WARN]: Invalid or expired token
+2025-09-24 12:04:47 [WARN]: Invalid or expired token
+2025-09-24 12:04:47 [WARN]: Invalid or expired token
+2025-09-24 12:04:47 [WARN]: Invalid refresh token used
+2025-09-24 12:05:01 [WARN]: Logout failed - invalid refresh token
+2025-09-24 12:05:03 [WARN]: Logout failed - invalid refresh token
+2025-09-24 12:05:04 [WARN]: Logout failed - invalid refresh token
+2025-09-24 12:05:04 [WARN]: Logout failed - invalid refresh token
+2025-09-24 12:05:05 [WARN]: Logout failed - invalid refresh token
+2025-09-24 12:05:05 [WARN]: Logout failed - invalid refresh token
+2025-09-24 12:05:06 [WARN]: Logout failed - invalid refresh token
+2025-09-24 12:05:06 [WARN]: Logout failed - invalid refresh token
+2025-09-24 12:05:06 [WARN]: Logout failed - invalid refresh token
+2025-09-24 12:06:00 [WARN]: Invalid or expired token
+2025-09-24 12:06:00 [WARN]: Invalid or expired token
+2025-09-24 12:06:00 [WARN]: Invalid or expired token
+2025-09-24 12:06:00 [WARN]: Invalid or expired token
+2025-09-24 12:06:00 [WARN]: Invalid refresh token used
+2025-09-24 12:06:17 [INFO]: User logged in: ramaniyagnik06@gmail.com
+2025-09-24 12:28:27 [WARN]: Invalid or expired token
+2025-09-24 12:28:27 [WARN]: Invalid or expired token
+2025-09-24 12:28:27 [WARN]: Invalid or expired token
+2025-09-24 12:28:27 [WARN]: Invalid or expired token
+2025-09-24 12:28:27 [WARN]: Invalid or expired token
+2025-09-24 12:28:27 [WARN]: Invalid or expired token
+2025-09-24 12:28:27 [INFO]: Refresh token renewed for user: ramaniyagnik06@gmail.com
+2025-09-24 12:34:19 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 12:34:19 [INFO]: ✅ Database connected
+2025-09-24 12:34:19 [INFO]: ✅ Tables synced
+2025-09-24 12:34:19 [INFO]: 🚀 Server running on port 4000
+2025-09-24 12:35:37 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 12:35:37 [INFO]: ✅ Database connected
+2025-09-24 12:35:38 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 12:35:38 [INFO]: ✅ Database connected
+2025-09-24 12:35:38 [INFO]: ✅ Tables synced
+2025-09-24 12:35:38 [INFO]: 🚀 Server running on port 4000
+2025-09-24 12:35:39 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 12:35:39 [INFO]: ✅ Database connected
+2025-09-24 12:35:39 [INFO]: ✅ Tables synced
+2025-09-24 12:35:39 [INFO]: 🚀 Server running on port 4000
+2025-09-24 12:49:40 [WARN]: Invalid or expired token
+2025-09-24 12:49:40 [WARN]: Invalid or expired token
+2025-09-24 12:49:40 [WARN]: Invalid or expired token
+2025-09-24 12:49:40 [WARN]: Invalid or expired token
+2025-09-24 12:49:40 [WARN]: Invalid or expired token
+2025-09-24 12:49:40 [WARN]: Invalid or expired token
+2025-09-24 12:49:40 [INFO]: Refresh token renewed for user: ramaniyagnik06@gmail.com
+2025-09-24 13:15:10 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 13:15:10 [INFO]: ✅ Database connected
+2025-09-24 13:15:10 [INFO]: ✅ Tables synced
+2025-09-24 13:15:10 [INFO]: 🚀 Server running on port 4000
+2025-09-24 13:15:21 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 13:15:21 [INFO]: ✅ Database connected
+2025-09-24 13:15:21 [INFO]: ✅ Tables synced
+2025-09-24 13:15:21 [INFO]: 🚀 Server running on port 4000
+2025-09-24 13:15:32 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 13:15:32 [INFO]: ✅ Database connected
+2025-09-24 13:15:32 [INFO]: ✅ Tables synced
+2025-09-24 13:15:32 [INFO]: 🚀 Server running on port 4000
+2025-09-24 13:16:33 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 13:16:33 [INFO]: ✅ Database connected
+2025-09-24 13:16:33 [INFO]: ✅ Tables synced
+2025-09-24 13:16:33 [INFO]: 🚀 Server running on port 4000
+2025-09-24 13:16:36 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 13:16:36 [INFO]: ✅ Database connected
+2025-09-24 13:16:36 [INFO]: ✅ Tables synced
+2025-09-24 13:16:36 [INFO]: 🚀 Server running on port 4000
+2025-09-24 13:16:58 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 13:16:58 [INFO]: ✅ Database connected
+2025-09-24 13:16:58 [INFO]: ✅ Tables synced
+2025-09-24 13:16:58 [INFO]: 🚀 Server running on port 4000
+2025-09-24 13:17:04 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 13:17:04 [INFO]: ✅ Database connected
+2025-09-24 13:17:04 [INFO]: ✅ Tables synced
+2025-09-24 13:17:04 [INFO]: 🚀 Server running on port 4000
+2025-09-24 13:17:14 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 13:17:14 [INFO]: ✅ Database connected
+2025-09-24 13:17:14 [INFO]: ✅ Tables synced
+2025-09-24 13:17:14 [INFO]: 🚀 Server running on port 4000
+2025-09-24 13:17:18 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 13:17:18 [INFO]: ✅ Database connected
+2025-09-24 13:17:18 [INFO]: ✅ Tables synced
+2025-09-24 13:17:18 [INFO]: 🚀 Server running on port 4000
+2025-09-24 13:17:22 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 13:17:23 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 13:17:27 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 13:17:41 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 13:17:45 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 13:17:45 [INFO]: ✅ Database connected
+2025-09-24 13:17:45 [INFO]: ✅ Tables synced
+2025-09-24 13:17:45 [INFO]: 🚀 Server running on port 4000
+2025-09-24 13:20:41 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 13:20:41 [INFO]: ✅ Database connected
+2025-09-24 13:20:41 [INFO]: ✅ Tables synced
+2025-09-24 13:20:41 [INFO]: 🚀 Server running on port 4000
+2025-09-24 13:20:52 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 13:20:52 [INFO]: ✅ Database connected
+2025-09-24 13:20:52 [INFO]: ✅ Tables synced
+2025-09-24 13:20:52 [INFO]: 🚀 Server running on port 4000
+2025-09-24 14:38:55 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 14:38:55 [INFO]: ✅ Database connected
+2025-09-24 14:38:55 [INFO]: ✅ Tables synced
+2025-09-24 14:38:55 [INFO]: 🚀 Server running on port 4000
+2025-09-24 14:39:05 [WARN]: Invalid or expired token
+2025-09-24 14:39:05 [WARN]: Invalid or expired token
+2025-09-24 14:39:05 [WARN]: Invalid or expired token
+2025-09-24 14:39:05 [WARN]: Invalid or expired token
+2025-09-24 14:39:05 [WARN]: Invalid or expired token
+2025-09-24 14:39:06 [WARN]: Invalid or expired token
+2025-09-24 14:39:06 [INFO]: Refresh token renewed for user: ramaniyagnik06@gmail.com
+2025-09-24 14:43:26 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 14:43:26 [INFO]: ✅ Database connected
+2025-09-24 14:43:26 [INFO]: ✅ Tables synced
+2025-09-24 14:43:26 [INFO]: 🚀 Server running on port 4000
+2025-09-24 14:45:02 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 14:45:02 [INFO]: ✅ Database connected
+2025-09-24 14:45:02 [INFO]: ✅ Tables synced
+2025-09-24 14:45:02 [INFO]: 🚀 Server running on port 4000
+2025-09-24 14:51:54 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 14:51:54 [INFO]: ✅ Database connected
+2025-09-24 14:51:54 [INFO]: ✅ Tables synced
+2025-09-24 14:51:54 [INFO]: 🚀 Server running on port 4000
+2025-09-24 14:55:05 [WARN]: Invalid or expired token
+2025-09-24 14:55:05 [WARN]: Invalid or expired token
+2025-09-24 14:55:05 [WARN]: Invalid or expired token
+2025-09-24 14:55:05 [WARN]: Invalid or expired token
+2025-09-24 14:55:05 [WARN]: Invalid or expired token
+2025-09-24 14:55:05 [WARN]: Invalid or expired token
+2025-09-24 14:55:05 [INFO]: Refresh token renewed for user: ramaniyagnik06@gmail.com
+2025-09-24 15:10:05 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:10:05 [INFO]: ✅ Database connected
+2025-09-24 15:10:05 [INFO]: ✅ Tables synced
+2025-09-24 15:10:05 [INFO]: 🚀 Server running on port 4000
+2025-09-24 15:13:22 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:13:22 [INFO]: ✅ Database connected
+2025-09-24 15:13:22 [INFO]: ✅ Tables synced
+2025-09-24 15:13:22 [INFO]: 🚀 Server running on port 4000
+2025-09-24 15:13:25 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:13:25 [INFO]: ✅ Database connected
+2025-09-24 15:13:25 [INFO]: ✅ Tables synced
+2025-09-24 15:13:25 [INFO]: 🚀 Server running on port 4000
+2025-09-24 15:15:06 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:15:06 [INFO]: ✅ Database connected
+2025-09-24 15:15:06 [INFO]: ✅ Tables synced
+2025-09-24 15:15:06 [INFO]: 🚀 Server running on port 4000
+2025-09-24 15:15:09 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:15:09 [INFO]: ✅ Database connected
+2025-09-24 15:15:09 [INFO]: ✅ Tables synced
+2025-09-24 15:15:09 [INFO]: 🚀 Server running on port 4000
+2025-09-24 15:15:11 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:15:16 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:15:18 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:15:24 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:15:27 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:15:27 [INFO]: ✅ Database connected
+2025-09-24 15:15:27 [INFO]: ✅ Tables synced
+2025-09-24 15:15:27 [INFO]: 🚀 Server running on port 4000
+2025-09-24 15:15:29 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:15:31 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:15:31 [INFO]: ✅ Database connected
+2025-09-24 15:15:31 [INFO]: ✅ Tables synced
+2025-09-24 15:15:31 [INFO]: 🚀 Server running on port 4000
+2025-09-24 15:15:34 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:15:35 [INFO]: ✅ Database connected
+2025-09-24 15:15:35 [INFO]: ✅ Tables synced
+2025-09-24 15:15:35 [INFO]: 🚀 Server running on port 4000
+2025-09-24 15:15:36 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:15:36 [INFO]: ✅ Database connected
+2025-09-24 15:15:37 [INFO]: ✅ Tables synced
+2025-09-24 15:15:37 [INFO]: 🚀 Server running on port 4000
+2025-09-24 15:15:40 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:15:40 [INFO]: ✅ Database connected
+2025-09-24 15:15:40 [INFO]: ✅ Tables synced
+2025-09-24 15:15:40 [INFO]: 🚀 Server running on port 4000
+2025-09-24 15:15:42 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:15:42 [INFO]: ✅ Database connected
+2025-09-24 15:15:42 [INFO]: ✅ Tables synced
+2025-09-24 15:15:42 [INFO]: 🚀 Server running on port 4000
+2025-09-24 15:16:16 [WARN]: Invalid or expired token
+2025-09-24 15:16:16 [INFO]: Refresh token renewed for user: ramaniyagnik06@gmail.com
+2025-09-24 15:18:38 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:18:39 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:18:39 [INFO]: ✅ Database connected
+2025-09-24 15:18:39 [INFO]: ✅ Tables synced
+2025-09-24 15:18:39 [INFO]: 🚀 Server running on port 4000
+2025-09-24 15:25:22 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:25:22 [INFO]: ✅ Database connected
+2025-09-24 15:25:22 [INFO]: ✅ Tables synced
+2025-09-24 15:25:22 [INFO]: 🚀 Server running on port 4000
+2025-09-24 15:26:51 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:26:51 [INFO]: ✅ Database connected
+2025-09-24 15:26:51 [INFO]: ✅ Tables synced
+2025-09-24 15:26:51 [INFO]: 🚀 Server running on port 4000
+2025-09-24 15:27:22 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:27:22 [INFO]: ✅ Database connected
+2025-09-24 15:27:22 [INFO]: ✅ Tables synced
+2025-09-24 15:27:23 [INFO]: 🚀 Server running on port 4000
+2025-09-24 15:27:26 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:27:26 [INFO]: ✅ Database connected
+2025-09-24 15:27:26 [INFO]: ✅ Tables synced
+2025-09-24 15:27:26 [INFO]: 🚀 Server running on port 4000
+2025-09-24 15:27:29 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:27:29 [INFO]: ✅ Database connected
+2025-09-24 15:27:29 [INFO]: ✅ Tables synced
+2025-09-24 15:27:29 [INFO]: 🚀 Server running on port 4000
+2025-09-24 15:28:32 [INFO]: User logged out successfully
+2025-09-24 15:29:00 [INFO]: User logged in: yagnik.itechnotion@gmail.com
+2025-09-24 15:33:31 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:33:31 [INFO]: ✅ Database connected
+2025-09-24 15:33:31 [INFO]: ✅ Tables synced
+2025-09-24 15:33:31 [INFO]: 🚀 Server running on port 4000
+2025-09-24 15:37:19 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:37:19 [INFO]: ✅ Database connected
+2025-09-24 15:37:19 [INFO]: ✅ Tables synced
+2025-09-24 15:37:19 [INFO]: 🚀 Server running on port 4000
+2025-09-24 15:37:22 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:37:22 [INFO]: ✅ Database connected
+2025-09-24 15:37:22 [INFO]: ✅ Tables synced
+2025-09-24 15:37:22 [INFO]: 🚀 Server running on port 4000
+2025-09-24 15:37:28 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:37:28 [INFO]: ✅ Database connected
+2025-09-24 15:37:28 [INFO]: ✅ Tables synced
+2025-09-24 15:37:28 [INFO]: 🚀 Server running on port 4000
+2025-09-24 15:37:43 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:37:43 [INFO]: ✅ Database connected
+2025-09-24 15:37:43 [INFO]: ✅ Tables synced
+2025-09-24 15:37:43 [INFO]: 🚀 Server running on port 4000
+2025-09-24 15:44:17 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:44:17 [INFO]: ✅ Database connected
+2025-09-24 15:44:17 [INFO]: ✅ Tables synced
+2025-09-24 15:44:17 [INFO]: 🚀 Server running on port 4000
+2025-09-24 15:44:53 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:44:53 [INFO]: ✅ Database connected
+2025-09-24 15:44:53 [INFO]: ✅ Tables synced
+2025-09-24 15:44:53 [INFO]: 🚀 Server running on port 4000
+2025-09-24 15:44:54 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 15:44:54 [INFO]: ✅ Database connected
+2025-09-24 15:44:54 [INFO]: ✅ Tables synced
+2025-09-24 15:44:54 [INFO]: 🚀 Server running on port 4000
+2025-09-24 15:46:02 [WARN]: Invalid or expired token
+2025-09-24 15:46:02 [WARN]: Invalid or expired token
+2025-09-24 15:46:02 [WARN]: Invalid or expired token
+2025-09-24 15:46:02 [WARN]: Invalid or expired token
+2025-09-24 15:46:02 [WARN]: Invalid or expired token
+2025-09-24 15:46:02 [WARN]: Invalid or expired token
+2025-09-24 15:46:02 [INFO]: Refresh token renewed for user: yagnik.itechnotion@gmail.com
+2025-09-24 15:56:15 [INFO]: User logged out successfully
+2025-09-24 15:56:29 [INFO]: User logged in: ramaniyagnik06@gmail.com
+2025-09-24 16:25:06 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 16:25:06 [INFO]: ✅ Database connected
+2025-09-24 16:25:06 [INFO]: ✅ Tables synced
+2025-09-24 16:25:06 [INFO]: 🚀 Server running on port 4000
+2025-09-24 16:25:19 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 16:25:19 [INFO]: ✅ Database connected
+2025-09-24 16:25:19 [INFO]: ✅ Tables synced
+2025-09-24 16:25:19 [INFO]: 🚀 Server running on port 4000
+2025-09-24 16:25:22 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 16:25:22 [INFO]: ✅ Database connected
+2025-09-24 16:25:22 [INFO]: ✅ Tables synced
+2025-09-24 16:25:22 [INFO]: 🚀 Server running on port 4000
+2025-09-24 16:26:23 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 16:26:23 [INFO]: ✅ Database connected
+2025-09-24 16:26:23 [INFO]: ✅ Tables synced
+2025-09-24 16:26:23 [INFO]: 🚀 Server running on port 4000
+2025-09-24 16:26:32 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 16:26:32 [INFO]: ✅ Database connected
+2025-09-24 16:26:32 [INFO]: ✅ Tables synced
+2025-09-24 16:26:32 [INFO]: 🚀 Server running on port 4000
+2025-09-24 16:26:37 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 16:26:37 [INFO]: ✅ Database connected
+2025-09-24 16:26:37 [INFO]: ✅ Tables synced
+2025-09-24 16:26:37 [INFO]: 🚀 Server running on port 4000
+2025-09-24 16:27:37 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 16:27:37 [INFO]: ✅ Database connected
+2025-09-24 16:27:37 [INFO]: ✅ Tables synced
+2025-09-24 16:27:37 [INFO]: 🚀 Server running on port 4000
+2025-09-24 16:39:41 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 16:39:41 [INFO]: ✅ Database connected
+2025-09-24 16:39:41 [INFO]: ✅ Tables synced
+2025-09-24 16:39:41 [INFO]: 🚀 Server running on port 4000
+2025-09-24 16:40:27 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 16:40:27 [INFO]: ✅ Database connected
+2025-09-24 16:40:27 [INFO]: ✅ Tables synced
+2025-09-24 16:40:27 [INFO]: 🚀 Server running on port 4000
+2025-09-24 16:56:30 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 16:56:30 [INFO]: ✅ Database connected
+2025-09-24 16:56:30 [INFO]: ✅ Tables synced
+2025-09-24 16:56:30 [INFO]: 🚀 Server running on port 4000
+2025-09-24 16:56:39 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 16:56:39 [INFO]: ✅ Database connected
+2025-09-24 16:56:39 [INFO]: ✅ Tables synced
+2025-09-24 16:56:39 [INFO]: 🚀 Server running on port 4000
+2025-09-24 17:02:49 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 17:02:49 [INFO]: ✅ Database connected
+2025-09-24 17:02:49 [INFO]: ✅ Tables synced
+2025-09-24 17:02:49 [INFO]: 🚀 Server running on port 4000
+2025-09-24 17:03:04 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 17:03:04 [INFO]: ✅ Database connected
+2025-09-24 17:03:04 [INFO]: ✅ Tables synced
+2025-09-24 17:03:04 [INFO]: 🚀 Server running on port 4000
+2025-09-24 17:03:14 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 17:03:14 [INFO]: ✅ Database connected
+2025-09-24 17:03:14 [INFO]: ✅ Tables synced
+2025-09-24 17:03:14 [INFO]: 🚀 Server running on port 4000
+2025-09-24 17:29:16 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-24 17:29:16 [INFO]: ✅ Database connected
+2025-09-24 17:29:16 [INFO]: ✅ Tables synced
+2025-09-24 17:29:16 [INFO]: 🚀 Server running on port 4000
+2025-09-26 10:55:48 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-26 10:55:48 [INFO]: ✅ Database connected
+2025-09-26 10:55:48 [INFO]: ✅ Tables synced
+2025-09-26 10:55:48 [INFO]: 🚀 Server running on port 4000
+2025-09-26 10:56:06 [WARN]: Invalid or expired token
+2025-09-26 10:56:06 [WARN]: Invalid or expired token
+2025-09-26 10:56:06 [WARN]: Invalid or expired token
+2025-09-26 10:56:06 [WARN]: Invalid or expired token
+2025-09-26 10:56:06 [INFO]: Refresh token renewed for user: ramaniyagnik06@gmail.com
+2025-09-26 10:56:36 [INFO]: User logged out successfully
+2025-09-26 10:57:06 [INFO]: User logged in: yagnik.itechnotion@gmail.com
+2025-09-26 15:07:06 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-26 15:07:06 [INFO]: ✅ Database connected
+2025-09-26 15:07:06 [INFO]: ✅ Tables synced
+2025-09-26 15:07:06 [INFO]: 🚀 Server running on port 4000
+2025-09-26 15:07:11 [WARN]: Invalid or expired token
+2025-09-26 15:07:11 [WARN]: Invalid or expired token
+2025-09-26 15:07:11 [WARN]: Invalid or expired token
+2025-09-26 15:07:11 [WARN]: Invalid or expired token
+2025-09-26 15:07:11 [WARN]: Invalid or expired token
+2025-09-26 15:07:11 [WARN]: Invalid or expired token
+2025-09-26 15:07:11 [INFO]: Refresh token renewed for user: yagnik.itechnotion@gmail.com
+2025-09-26 17:59:11 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-26 17:59:11 [INFO]: ✅ Database connected
+2025-09-26 17:59:11 [INFO]: ✅ Tables synced
+2025-09-26 17:59:11 [INFO]: 🚀 Server running on port 4000
+2025-09-29 10:37:32 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-29 10:37:32 [INFO]: ✅ Database connected
+2025-09-29 10:37:32 [INFO]: ✅ Tables synced
+2025-09-29 10:37:32 [INFO]: 🚀 Server running on port 4000
+2025-09-29 10:37:47 [WARN]: Invalid or expired token
+2025-09-29 10:37:47 [WARN]: Invalid or expired token
+2025-09-29 10:37:47 [WARN]: Invalid or expired token
+2025-09-29 10:37:47 [WARN]: Invalid or expired token
+2025-09-29 10:37:47 [INFO]: Refresh token renewed for user: yagnik.itechnotion@gmail.com
+2025-09-29 10:37:50 [INFO]: User logged out successfully
+2025-09-29 10:41:38 [WARN]: Access denied - no token provided
+2025-09-29 10:41:38 [WARN]: Access denied - no token provided
+2025-09-29 10:41:38 [WARN]: Access denied - no token provided
+2025-09-29 10:41:38 [WARN]: Access denied - no token provided
+2025-09-29 10:46:18 [INFO]: User logged in: ramaniyagnik06@gmail.com
+2025-09-29 10:53:27 [WARN]: Access denied - no token provided
+2025-09-29 10:53:27 [WARN]: Access denied - no token provided
+2025-09-29 10:53:27 [WARN]: Access denied - no token provided
+2025-09-29 10:53:27 [WARN]: Access denied - no token provided
+2025-09-29 10:53:54 [INFO]: User logged in: yagnik.itechnotion@gmail.com
+2025-09-29 17:45:15 [WARN]: Invalid or expired token
+2025-09-29 17:45:15 [WARN]: Invalid or expired token
+2025-09-29 17:45:15 [WARN]: Invalid or expired token
+2025-09-29 17:45:15 [WARN]: Invalid or expired token
+2025-09-29 17:45:15 [WARN]: Invalid or expired token
+2025-09-29 17:45:15 [WARN]: Invalid or expired token
+2025-09-29 17:45:16 [INFO]: Refresh token renewed for user: yagnik.itechnotion@gmail.com
+2025-09-29 17:58:05 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-29 17:58:05 [INFO]: ✅ Database connected
+2025-09-29 17:58:06 [INFO]: ✅ Tables synced
+2025-09-29 17:58:06 [INFO]: 🚀 Server running on port 4000
+2025-09-30 11:47:21 [INFO]: ✅ Connected to MySQL with Sequelize!
+2025-09-30 11:47:21 [INFO]: ✅ Database connected
+2025-09-30 11:47:21 [INFO]: ✅ Tables synced
+2025-09-30 11:47:21 [INFO]: 🚀 Server running on port 4000
+2025-09-30 11:47:31 [WARN]: Invalid or expired token
+2025-09-30 11:47:31 [WARN]: Invalid or expired token
+2025-09-30 11:47:31 [WARN]: Invalid or expired token
+2025-09-30 11:47:31 [WARN]: Invalid or expired token
+2025-09-30 11:47:32 [INFO]: Refresh token renewed for user: yagnik.itechnotion@gmail.com
+2025-09-30 11:55:56 [INFO]: Category updated: 3
+2025-09-30 11:56:06 [INFO]: Category updated: 3
+2025-09-30 11:56:52 [INFO]: Category updated: 3
+2025-09-30 12:04:44 [WARN]: Invalid or expired token
+2025-09-30 12:04:44 [WARN]: Invalid or expired token
+2025-09-30 12:04:44 [WARN]: Invalid or expired token
+2025-09-30 12:04:44 [WARN]: Invalid or expired token
+2025-09-30 12:04:44 [INFO]: Refresh token renewed for user: yagnik.itechnotion@gmail.com
+2025-09-30 12:12:11 [INFO]: Category updated: 3
+2025-09-30 12:12:21 [INFO]: Category updated: 3
+2025-09-30 12:13:55 [INFO]: Category updated: 3
+2025-09-30 12:14:11 [INFO]: Category updated: 3
